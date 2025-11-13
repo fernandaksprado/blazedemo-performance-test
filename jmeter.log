@@ -1,0 +1,942 @@
+2025-11-13 14:15:20,887 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2025-11-13 14:15:20,894 INFO o.a.j.JMeter: Loading user properties from: /opt/homebrew/Cellar/jmeter/5.6.3/libexec/bin/user.properties
+2025-11-13 14:15:20,895 INFO o.a.j.JMeter: Loading system properties from: /opt/homebrew/Cellar/jmeter/5.6.3/libexec/bin/system.properties
+2025-11-13 14:15:20,897 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2025-11-13 14:15:20,897 INFO o.a.j.JMeter: Version 5.6.3
+2025-11-13 14:15:20,897 INFO o.a.j.JMeter: java.version=21.0.9
+2025-11-13 14:15:20,897 INFO o.a.j.JMeter: java.vm.name=OpenJDK 64-Bit Server VM
+2025-11-13 14:15:20,897 INFO o.a.j.JMeter: os.name=Mac OS X
+2025-11-13 14:15:20,897 INFO o.a.j.JMeter: os.arch=aarch64
+2025-11-13 14:15:20,897 INFO o.a.j.JMeter: os.version=15.6.1
+2025-11-13 14:15:20,897 INFO o.a.j.JMeter: file.encoding=UTF-8
+2025-11-13 14:15:20,897 INFO o.a.j.JMeter: java.awt.headless=true
+2025-11-13 14:15:20,897 INFO o.a.j.JMeter: Max memory     =1073741824
+2025-11-13 14:15:20,897 INFO o.a.j.JMeter: Available Processors =10
+2025-11-13 14:15:20,900 INFO o.a.j.JMeter: Default Locale=English (EN)
+2025-11-13 14:15:20,901 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2025-11-13 14:15:20,901 INFO o.a.j.JMeter: JMeterHome=/opt/homebrew/Cellar/jmeter/5.6.3/libexec
+2025-11-13 14:15:20,901 INFO o.a.j.JMeter: user.dir  =/Users/fernandaprado/Documents/blazedemo_pro
+2025-11-13 14:15:20,901 INFO o.a.j.JMeter: PWD       =/Users/fernandaprado/Documents/blazedemo_pro
+2025-11-13 14:15:20,902 INFO o.a.j.JMeter: IP: 192.168.2.5 Name: Stardurst.local FullName: 192.168.2.5
+2025-11-13 14:15:20,906 INFO o.a.j.JMeter: Setting property 'jmeter.reportgenerator.outputdir' to:'/Users/fernandaprado/Documents/blazedemo_pro/dashboard'
+2025-11-13 14:15:20,907 INFO o.a.j.s.FileServer: Default base='/Users/fernandaprado/Documents/blazedemo_pro'
+2025-11-13 14:15:20,908 INFO o.a.j.s.FileServer: Set new base='/Users/fernandaprado/Documents/blazedemo_pro'
+2025-11-13 14:15:20,965 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2025-11-13 14:15:20,978 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2025-11-13 14:15:20,979 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2025-11-13 14:15:20,980 INFO o.a.j.s.SaveService: Loading file: blazedemo.jmx
+2025-11-13 14:15:21,001 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-11-13 14:15:21,001 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-11-13 14:15:21,001 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-11-13 14:15:21,001 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-11-13 14:15:21,001 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2025-11-13 14:15:21,001 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2025-11-13 14:15:21,010 INFO o.a.j.JMeter: Creating summariser <summary>
+2025-11-13 14:15:21,011 INFO o.a.j.r.d.ReportGenerator: ReportGenerator will use for Parsing the separator: ','
+2025-11-13 14:15:21,011 INFO o.a.j.r.d.ReportGenerator: Will generate report at end of test from  results file: results/resultados.jtl
+2025-11-13 14:15:21,011 INFO o.a.j.r.d.ReportGenerator: Reading report generator properties from: /opt/homebrew/Cellar/jmeter/5.6.3/libexec/bin/reportgenerator.properties
+2025-11-13 14:15:21,011 INFO o.a.j.r.d.ReportGenerator: Merging with JMeter properties
+2025-11-13 14:15:21,013 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.temp_dir' not found, using default value 'temp' instead.
+2025-11-13 14:15:21,013 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.apdex_per_transaction' not found, using default value 'null' instead.
+2025-11-13 14:15:21,013 INFO o.a.j.r.c.ReportGeneratorConfiguration: apdex_per_transaction is empty, not APDEX per transaction customization
+2025-11-13 14:15:21,013 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.sample_filter' not found, using default value 'null' instead.
+2025-11-13 14:15:21,013 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.report_title' not found, using default value 'null' instead.
+2025-11-13 14:15:21,013 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.start_date' not found, using default value 'null' instead.
+2025-11-13 14:15:21,013 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.end_date' not found, using default value 'null' instead.
+2025-11-13 14:15:21,013 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.date_format' not found, using default value 'null' instead.
+2025-11-13 14:15:21,014 INFO o.a.j.r.c.ReportGeneratorConfiguration: Will use date range start date: null, end date: null
+2025-11-13 14:15:21,015 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.totalTPS.exclude_controllers' not found, using default value 'false' instead.
+2025-11-13 14:15:21,015 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.activeThreadsOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-11-13 14:15:21,015 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.timeVsThreads.exclude_controllers' not found, using default value 'false' instead.
+2025-11-13 14:15:21,015 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimeDistribution.exclude_controllers' not found, using default value 'false' instead.
+2025-11-13 14:15:21,015 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.transactionsPerSecond.exclude_controllers' not found, using default value 'false' instead.
+2025-11-13 14:15:21,015 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentiles.exclude_controllers' not found, using default value 'false' instead.
+2025-11-13 14:15:21,015 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentilesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-11-13 14:15:21,015 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-11-13 14:15:21,015 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.connectTimeOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-11-13 14:15:21,016 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.latenciesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-11-13 14:15:21,016 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.filters_only_sample_series' not found, using default value 'true' instead.
+2025-11-13 14:15:21,016 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.series_filter' not found, using default value '' instead.
+2025-11-13 14:15:21,016 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.show_controllers_only' not found, using default value 'false' instead.
+2025-11-13 14:15:21,016 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.filters_only_sample_series' not found, using default value 'true' instead.
+2025-11-13 14:15:21,016 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.series_filter' not found, using default value '' instead.
+2025-11-13 14:15:21,016 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.show_controllers_only' not found, using default value 'false' instead.
+2025-11-13 14:15:21,020 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2025-11-13 14:15:21,020 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2025-11-13 14:15:21,020 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2025-11-13 14:15:21,021 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2025-11-13 14:15:21,021 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2025-11-13 14:15:21,039 INFO o.a.j.r.ClassFinder: Will scan jar /opt/homebrew/Cellar/jmeter/5.6.3/libexec/lib/ext/jmeter-plugins-manager-1.9.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-11-13 14:15:21,065 WARN o.a.j.r.ClassFinder: Can not open the jar /opt/homebrew/Cellar/jmeter/5.6.3/libexec/lib/ext/JMeterPlugins-Manager.jar, message: zip END header not found
+java.util.zip.ZipException: zip END header not found
+	at java.base/java.util.zip.ZipFile$Source.findEND(ZipFile.java:1649) ~[?:?]
+	at java.base/java.util.zip.ZipFile$Source.initCEN(ZipFile.java:1657) ~[?:?]
+	at java.base/java.util.zip.ZipFile$Source.<init>(ZipFile.java:1495) ~[?:?]
+	at java.base/java.util.zip.ZipFile$Source.get(ZipFile.java:1458) ~[?:?]
+	at java.base/java.util.zip.ZipFile$CleanableResource.<init>(ZipFile.java:724) ~[?:?]
+	at java.base/java.util.zip.ZipFile.<init>(ZipFile.java:251) ~[?:?]
+	at java.base/java.util.zip.ZipFile.<init>(ZipFile.java:180) ~[?:?]
+	at java.base/java.util.jar.JarFile.<init>(JarFile.java:345) ~[?:?]
+	at java.base/java.util.jar.JarFile.<init>(JarFile.java:316) ~[?:?]
+	at java.base/java.util.jar.JarFile.<init>(JarFile.java:282) ~[?:?]
+	at org.apache.jorphan.reflect.ClassFinder.findClassesInOnePath(ClassFinder.java:478) ~[jorphan.jar:5.6.3]
+	at org.apache.jorphan.reflect.ClassFinder.findClasses(ClassFinder.java:443) ~[jorphan.jar:5.6.3]
+	at org.apache.jorphan.reflect.ClassFinder.findClassesThatExtend(ClassFinder.java:413) ~[jorphan.jar:5.6.3]
+	at org.apache.jorphan.reflect.ClassFinder.findClassesThatExtend(ClassFinder.java:336) ~[jorphan.jar:5.6.3]
+	at org.apache.jorphan.reflect.ClassFinder.findClassesThatExtend(ClassFinder.java:315) ~[jorphan.jar:5.6.3]
+	at org.apache.jmeter.util.JMeterUtils.findClassesThatExtend(JMeterUtils.java:402) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.util.JMeterUtils.loadServicesAndScanJars(JMeterUtils.java:349) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.engine.util.CompoundVariable.<clinit>(CompoundVariable.java:73) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.engine.util.ValueReplacer.<init>(ValueReplacer.java:43) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.engine.PreCompiler.<init>(PreCompiler.java:54) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.engine.StandardJMeterEngine.run(StandardJMeterEngine.java:412) ~[ApacheJMeter_core.jar:5.6.3]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572) ~[?:?]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+2025-11-13 14:15:21,068 WARN o.a.j.r.ClassFinder: Can not open the jar /opt/homebrew/Cellar/jmeter/5.6.3/libexec/lib/ext/JMeterPlugins-Manager.jar, message: zip END header not found
+java.util.zip.ZipException: zip END header not found
+	at java.base/java.util.zip.ZipFile$Source.findEND(ZipFile.java:1649) ~[?:?]
+	at java.base/java.util.zip.ZipFile$Source.initCEN(ZipFile.java:1657) ~[?:?]
+	at java.base/java.util.zip.ZipFile$Source.<init>(ZipFile.java:1495) ~[?:?]
+	at java.base/java.util.zip.ZipFile$Source.get(ZipFile.java:1458) ~[?:?]
+	at java.base/java.util.zip.ZipFile$CleanableResource.<init>(ZipFile.java:724) ~[?:?]
+	at java.base/java.util.zip.ZipFile.<init>(ZipFile.java:251) ~[?:?]
+	at java.base/java.util.zip.ZipFile.<init>(ZipFile.java:180) ~[?:?]
+	at java.base/java.util.zip.ZipFile.<init>(ZipFile.java:194) ~[?:?]
+	at org.apache.jorphan.reflect.ClassFinder.findClassesInOnePath(ClassFinder.java:496) ~[jorphan.jar:5.6.3]
+	at org.apache.jorphan.reflect.ClassFinder.findClasses(ClassFinder.java:443) ~[jorphan.jar:5.6.3]
+	at org.apache.jorphan.reflect.ClassFinder.findClassesThatExtend(ClassFinder.java:413) ~[jorphan.jar:5.6.3]
+	at org.apache.jorphan.reflect.ClassFinder.findClassesThatExtend(ClassFinder.java:336) ~[jorphan.jar:5.6.3]
+	at org.apache.jorphan.reflect.ClassFinder.findClassesThatExtend(ClassFinder.java:315) ~[jorphan.jar:5.6.3]
+	at org.apache.jmeter.util.JMeterUtils.findClassesThatExtend(JMeterUtils.java:402) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.util.JMeterUtils.loadServicesAndScanJars(JMeterUtils.java:349) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.engine.util.CompoundVariable.<clinit>(CompoundVariable.java:73) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.engine.util.ValueReplacer.<init>(ValueReplacer.java:43) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.engine.PreCompiler.<init>(PreCompiler.java:54) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.engine.StandardJMeterEngine.run(StandardJMeterEngine.java:412) ~[ApacheJMeter_core.jar:5.6.3]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572) ~[?:?]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+2025-11-13 14:15:21,072 INFO o.a.j.JMeter: Running test (1763054121072)
+2025-11-13 14:15:21,078 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Carga - Compra
+2025-11-13 14:15:21,078 INFO o.a.j.e.StandardJMeterEngine: Starting 250 threads for group Carga - Compra.
+2025-11-13 14:15:21,078 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2025-11-13 14:15:21,078 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=250 ramp-up=20 delayedStart=false
+2025-11-13 14:15:21,081 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-1
+2025-11-13 14:15:21,087 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = Stardurst.local
+2025-11-13 14:15:21,089 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2025-11-13 14:15:21,090 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2025-11-13 14:15:21,090 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2025-11-13 14:15:21,090 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2025-11-13 14:15:21,090 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2025-11-13 14:15:21,112 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2025-11-13 14:15:21,112 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2025-11-13 14:15:21,131 INFO o.a.j.p.h.s.h.LazyLayeredConnectionSocketFactory: Setting up HTTPS TrustAll Socket Factory
+2025-11-13 14:15:21,133 INFO o.a.j.u.JsseSSLManager: Using default SSL protocol: TLS
+2025-11-13 14:15:21,133 INFO o.a.j.u.JsseSSLManager: SSL session context: per-thread
+2025-11-13 14:15:21,164 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-2
+2025-11-13 14:15:21,169 INFO o.a.j.u.SSLManager: JmeterKeyStore Location:  type JKS
+2025-11-13 14:15:21,170 INFO o.a.j.u.SSLManager: KeyStore created OK
+2025-11-13 14:15:21,170 WARN o.a.j.u.SSLManager: Keystore file not found, loading empty keystore
+2025-11-13 14:15:21,244 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-3
+2025-11-13 14:15:21,324 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-4
+2025-11-13 14:15:21,404 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-5
+2025-11-13 14:15:21,484 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-6
+2025-11-13 14:15:21,564 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-7
+2025-11-13 14:15:21,643 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-8
+2025-11-13 14:15:21,723 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-9
+2025-11-13 14:15:21,803 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-10
+2025-11-13 14:15:21,883 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-11
+2025-11-13 14:15:21,964 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-12
+2025-11-13 14:15:22,043 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-13
+2025-11-13 14:15:22,123 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-14
+2025-11-13 14:15:22,203 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-15
+2025-11-13 14:15:22,283 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-16
+2025-11-13 14:15:22,363 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-17
+2025-11-13 14:15:22,441 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-18
+2025-11-13 14:15:22,520 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-19
+2025-11-13 14:15:22,600 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-20
+2025-11-13 14:15:22,684 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-21
+2025-11-13 14:15:22,763 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-22
+2025-11-13 14:15:22,843 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-23
+2025-11-13 14:15:22,923 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-24
+2025-11-13 14:15:23,003 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-25
+2025-11-13 14:15:23,083 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-26
+2025-11-13 14:15:23,161 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-27
+2025-11-13 14:15:23,243 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-28
+2025-11-13 14:15:23,324 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-29
+2025-11-13 14:15:23,404 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-30
+2025-11-13 14:15:23,485 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-31
+2025-11-13 14:15:23,563 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-32
+2025-11-13 14:15:23,643 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-33
+2025-11-13 14:15:23,719 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-34
+2025-11-13 14:15:23,803 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-35
+2025-11-13 14:15:23,883 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-36
+2025-11-13 14:15:23,963 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-37
+2025-11-13 14:15:24,043 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-38
+2025-11-13 14:15:24,123 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-39
+2025-11-13 14:15:24,202 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-40
+2025-11-13 14:15:24,284 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-41
+2025-11-13 14:15:24,360 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-42
+2025-11-13 14:15:24,440 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-43
+2025-11-13 14:15:24,520 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-44
+2025-11-13 14:15:24,604 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-45
+2025-11-13 14:15:24,684 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-46
+2025-11-13 14:15:24,760 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-47
+2025-11-13 14:15:24,844 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-48
+2025-11-13 14:15:24,924 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-49
+2025-11-13 14:15:25,003 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-50
+2025-11-13 14:15:25,080 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-51
+2025-11-13 14:15:25,163 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-52
+2025-11-13 14:15:25,244 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-53
+2025-11-13 14:15:25,324 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-54
+2025-11-13 14:15:25,403 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-55
+2025-11-13 14:15:25,483 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-56
+2025-11-13 14:15:25,560 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-57
+2025-11-13 14:15:25,643 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-58
+2025-11-13 14:15:25,724 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-59
+2025-11-13 14:15:25,800 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-60
+2025-11-13 14:15:25,883 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-61
+2025-11-13 14:15:25,964 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-62
+2025-11-13 14:15:26,044 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-63
+2025-11-13 14:15:26,120 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-64
+2025-11-13 14:15:26,203 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-65
+2025-11-13 14:15:26,284 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-66
+2025-11-13 14:15:26,363 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-67
+2025-11-13 14:15:26,443 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-68
+2025-11-13 14:15:26,523 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-69
+2025-11-13 14:15:26,603 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-70
+2025-11-13 14:15:26,683 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-71
+2025-11-13 14:15:26,763 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-72
+2025-11-13 14:15:26,844 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-73
+2025-11-13 14:15:26,923 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-74
+2025-11-13 14:15:27,003 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-75
+2025-11-13 14:15:27,083 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-76
+2025-11-13 14:15:27,163 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-77
+2025-11-13 14:15:27,239 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-78
+2025-11-13 14:15:27,323 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-79
+2025-11-13 14:15:27,404 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-80
+2025-11-13 14:15:27,484 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-81
+2025-11-13 14:15:27,563 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-82
+2025-11-13 14:15:27,643 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-83
+2025-11-13 14:15:27,723 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-84
+2025-11-13 14:15:27,803 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-85
+2025-11-13 14:15:27,883 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-86
+2025-11-13 14:15:27,964 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-87
+2025-11-13 14:15:28,044 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-88
+2025-11-13 14:15:28,119 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-89
+2025-11-13 14:15:28,203 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-90
+2025-11-13 14:15:28,281 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-91
+2025-11-13 14:15:28,364 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-92
+2025-11-13 14:15:28,440 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-93
+2025-11-13 14:15:28,522 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-94
+2025-11-13 14:15:28,603 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-95
+2025-11-13 14:15:28,683 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-96
+2025-11-13 14:15:28,759 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-97
+2025-11-13 14:15:28,843 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-98
+2025-11-13 14:15:28,923 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-99
+2025-11-13 14:15:29,000 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-100
+2025-11-13 14:15:29,084 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-101
+2025-11-13 14:15:29,163 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-102
+2025-11-13 14:15:29,243 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-103
+2025-11-13 14:15:29,323 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-104
+2025-11-13 14:15:29,403 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-105
+2025-11-13 14:15:29,483 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-106
+2025-11-13 14:15:29,563 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-107
+2025-11-13 14:15:29,643 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-108
+2025-11-13 14:15:29,721 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-109
+2025-11-13 14:15:29,801 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-110
+2025-11-13 14:15:29,883 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-111
+2025-11-13 14:15:29,961 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-112
+2025-11-13 14:15:30,002 INFO o.a.j.r.Summariser: summary +    924 in 00:00:09 =  103.5/s Avg:   510 Min:   398 Max:  1162 Err:     0 (0.00%) Active: 112 Started: 112 Finished: 0
+2025-11-13 14:15:30,041 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-113
+2025-11-13 14:15:30,122 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-114
+2025-11-13 14:15:30,201 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-115
+2025-11-13 14:15:30,282 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-116
+2025-11-13 14:15:30,363 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-117
+2025-11-13 14:15:30,443 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-118
+2025-11-13 14:15:30,523 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-119
+2025-11-13 14:15:30,598 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-120
+2025-11-13 14:15:30,681 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-121
+2025-11-13 14:15:30,761 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-122
+2025-11-13 14:15:30,841 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-123
+2025-11-13 14:15:30,922 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-124
+2025-11-13 14:15:31,004 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-125
+2025-11-13 14:15:31,081 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-126
+2025-11-13 14:15:31,158 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-127
+2025-11-13 14:15:31,239 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-128
+2025-11-13 14:15:31,319 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-129
+2025-11-13 14:15:31,398 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-130
+2025-11-13 14:15:31,481 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-131
+2025-11-13 14:15:31,560 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-132
+2025-11-13 14:15:31,642 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-133
+2025-11-13 14:15:31,721 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-134
+2025-11-13 14:15:31,801 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-135
+2025-11-13 14:15:31,880 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-136
+2025-11-13 14:15:31,960 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-137
+2025-11-13 14:15:32,043 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-138
+2025-11-13 14:15:32,121 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-139
+2025-11-13 14:15:32,203 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-140
+2025-11-13 14:15:32,284 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-141
+2025-11-13 14:15:32,363 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-142
+2025-11-13 14:15:32,443 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-143
+2025-11-13 14:15:32,521 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-144
+2025-11-13 14:15:32,600 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-145
+2025-11-13 14:15:32,683 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-146
+2025-11-13 14:15:32,764 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-147
+2025-11-13 14:15:32,843 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-148
+2025-11-13 14:15:32,923 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-149
+2025-11-13 14:15:33,004 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-150
+2025-11-13 14:15:33,084 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-151
+2025-11-13 14:15:33,160 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-152
+2025-11-13 14:15:33,239 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-153
+2025-11-13 14:15:33,321 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-154
+2025-11-13 14:15:33,400 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-155
+2025-11-13 14:15:33,482 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-156
+2025-11-13 14:15:33,563 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-157
+2025-11-13 14:15:33,640 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-158
+2025-11-13 14:15:33,720 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-159
+2025-11-13 14:15:33,800 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-160
+2025-11-13 14:15:33,883 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-161
+2025-11-13 14:15:33,961 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-162
+2025-11-13 14:15:34,044 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-163
+2025-11-13 14:15:34,122 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-164
+2025-11-13 14:15:34,200 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-165
+2025-11-13 14:15:34,285 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-166
+2025-11-13 14:15:34,364 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-167
+2025-11-13 14:15:34,439 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-168
+2025-11-13 14:15:34,519 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-169
+2025-11-13 14:15:34,602 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-170
+2025-11-13 14:15:34,679 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-171
+2025-11-13 14:15:34,763 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-172
+2025-11-13 14:15:34,840 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-173
+2025-11-13 14:15:34,922 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-174
+2025-11-13 14:15:35,000 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-175
+2025-11-13 14:15:35,082 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-176
+2025-11-13 14:15:35,160 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-177
+2025-11-13 14:15:35,240 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-178
+2025-11-13 14:15:35,320 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-179
+2025-11-13 14:15:35,402 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-180
+2025-11-13 14:15:35,481 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-181
+2025-11-13 14:15:35,561 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-182
+2025-11-13 14:15:35,641 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-183
+2025-11-13 14:15:35,720 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-184
+2025-11-13 14:15:35,800 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-185
+2025-11-13 14:15:35,881 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-186
+2025-11-13 14:15:35,960 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-187
+2025-11-13 14:15:36,041 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-188
+2025-11-13 14:15:36,121 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-189
+2025-11-13 14:15:36,200 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-190
+2025-11-13 14:15:36,280 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-191
+2025-11-13 14:15:36,359 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-192
+2025-11-13 14:15:36,440 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-193
+2025-11-13 14:15:36,522 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-194
+2025-11-13 14:15:36,603 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-195
+2025-11-13 14:15:36,679 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-196
+2025-11-13 14:15:36,762 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-197
+2025-11-13 14:15:36,839 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-198
+2025-11-13 14:15:36,923 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-199
+2025-11-13 14:15:36,998 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-200
+2025-11-13 14:15:37,079 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-201
+2025-11-13 14:15:37,160 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-202
+2025-11-13 14:15:37,245 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-203
+2025-11-13 14:15:37,321 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-204
+2025-11-13 14:15:37,401 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-205
+2025-11-13 14:15:37,483 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-206
+2025-11-13 14:15:37,563 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-207
+2025-11-13 14:15:37,643 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-208
+2025-11-13 14:15:37,723 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-209
+2025-11-13 14:15:37,803 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-210
+2025-11-13 14:15:37,884 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-211
+2025-11-13 14:15:37,938 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-15
+2025-11-13 14:15:37,938 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-15
+2025-11-13 14:15:37,963 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-212
+2025-11-13 14:15:38,043 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-213
+2025-11-13 14:15:38,123 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-214
+2025-11-13 14:15:38,135 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-14
+2025-11-13 14:15:38,135 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-14
+2025-11-13 14:15:38,203 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-215
+2025-11-13 14:15:38,239 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-1
+2025-11-13 14:15:38,239 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-1
+2025-11-13 14:15:38,283 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-216
+2025-11-13 14:15:38,291 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-8
+2025-11-13 14:15:38,291 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-8
+2025-11-13 14:15:38,348 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-7
+2025-11-13 14:15:38,348 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-7
+2025-11-13 14:15:38,363 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-217
+2025-11-13 14:15:38,443 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-218
+2025-11-13 14:15:38,476 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-4
+2025-11-13 14:15:38,477 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-4
+2025-11-13 14:15:38,524 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-219
+2025-11-13 14:15:38,530 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-3
+2025-11-13 14:15:38,530 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-3
+2025-11-13 14:15:38,566 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-6
+2025-11-13 14:15:38,566 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-6
+2025-11-13 14:15:38,603 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-220
+2025-11-13 14:15:38,682 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-221
+2025-11-13 14:15:38,691 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-28
+2025-11-13 14:15:38,691 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-28
+2025-11-13 14:15:38,704 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-2
+2025-11-13 14:15:38,704 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-2
+2025-11-13 14:15:38,763 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-222
+2025-11-13 14:15:38,841 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-223
+2025-11-13 14:15:38,841 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-11
+2025-11-13 14:15:38,841 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-11
+2025-11-13 14:15:38,873 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-13
+2025-11-13 14:15:38,873 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-13
+2025-11-13 14:15:38,921 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-224
+2025-11-13 14:15:39,003 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-225
+2025-11-13 14:15:39,083 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-226
+2025-11-13 14:15:39,159 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-227
+2025-11-13 14:15:39,240 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-228
+2025-11-13 14:15:39,321 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-229
+2025-11-13 14:15:39,403 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-230
+2025-11-13 14:15:39,483 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-231
+2025-11-13 14:15:39,537 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-10
+2025-11-13 14:15:39,537 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-10
+2025-11-13 14:15:39,563 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-232
+2025-11-13 14:15:39,611 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-9
+2025-11-13 14:15:39,611 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-9
+2025-11-13 14:15:39,643 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-233
+2025-11-13 14:15:39,723 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-234
+2025-11-13 14:15:39,801 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-25
+2025-11-13 14:15:39,801 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-25
+2025-11-13 14:15:39,803 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-235
+2025-11-13 14:15:39,884 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-236
+2025-11-13 14:15:39,964 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-237
+2025-11-13 14:15:39,988 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-23
+2025-11-13 14:15:39,988 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-23
+2025-11-13 14:15:40,043 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-238
+2025-11-13 14:15:40,056 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-26
+2025-11-13 14:15:40,056 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-26
+2025-11-13 14:15:40,123 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-239
+2025-11-13 14:15:40,163 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-17
+2025-11-13 14:15:40,164 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-17
+2025-11-13 14:15:40,198 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-240
+2025-11-13 14:15:40,206 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-12
+2025-11-13 14:15:40,206 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-12
+2025-11-13 14:15:40,283 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-241
+2025-11-13 14:15:40,363 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-242
+2025-11-13 14:15:40,443 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-243
+2025-11-13 14:15:40,519 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-244
+2025-11-13 14:15:40,564 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-18
+2025-11-13 14:15:40,564 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-18
+2025-11-13 14:15:40,601 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-245
+2025-11-13 14:15:40,628 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-5
+2025-11-13 14:15:40,628 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-5
+2025-11-13 14:15:40,681 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-246
+2025-11-13 14:15:40,710 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-22
+2025-11-13 14:15:40,711 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-22
+2025-11-13 14:15:40,760 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-247
+2025-11-13 14:15:40,841 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-248
+2025-11-13 14:15:40,920 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-249
+2025-11-13 14:15:40,960 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-20
+2025-11-13 14:15:40,961 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-20
+2025-11-13 14:15:41,004 INFO o.a.j.t.JMeterThread: Thread started: Carga - Compra 1-250
+2025-11-13 14:15:41,018 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-21
+2025-11-13 14:15:41,018 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-21
+2025-11-13 14:15:41,036 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-19
+2025-11-13 14:15:41,037 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-19
+2025-11-13 14:15:41,135 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-41
+2025-11-13 14:15:41,136 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-41
+2025-11-13 14:15:41,283 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-37
+2025-11-13 14:15:41,284 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-37
+2025-11-13 14:15:41,354 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-32
+2025-11-13 14:15:41,355 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-32
+2025-11-13 14:15:41,447 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-27
+2025-11-13 14:15:41,447 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-27
+2025-11-13 14:15:41,554 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-31
+2025-11-13 14:15:41,554 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-31
+2025-11-13 14:15:41,641 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-35
+2025-11-13 14:15:41,641 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-35
+2025-11-13 14:15:41,787 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-46
+2025-11-13 14:15:41,787 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-46
+2025-11-13 14:15:42,042 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-49
+2025-11-13 14:15:42,043 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-49
+2025-11-13 14:15:42,156 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-24
+2025-11-13 14:15:42,156 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-24
+2025-11-13 14:15:42,269 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-29
+2025-11-13 14:15:42,269 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-29
+2025-11-13 14:15:42,666 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-60
+2025-11-13 14:15:42,666 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-60
+2025-11-13 14:15:42,747 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-42
+2025-11-13 14:15:42,747 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-42
+2025-11-13 14:15:42,824 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-36
+2025-11-13 14:15:42,824 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-36
+2025-11-13 14:15:43,059 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-43
+2025-11-13 14:15:43,060 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-43
+2025-11-13 14:15:43,200 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-16
+2025-11-13 14:15:43,200 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-16
+2025-11-13 14:15:43,371 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-48
+2025-11-13 14:15:43,371 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-48
+2025-11-13 14:15:43,575 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-62
+2025-11-13 14:15:43,575 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-62
+2025-11-13 14:15:43,639 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-61
+2025-11-13 14:15:43,639 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-61
+2025-11-13 14:15:43,760 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-34
+2025-11-13 14:15:43,760 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-34
+2025-11-13 14:15:44,078 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-50
+2025-11-13 14:15:44,078 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-50
+2025-11-13 14:15:44,081 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-63
+2025-11-13 14:15:44,081 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-63
+2025-11-13 14:15:44,272 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-68
+2025-11-13 14:15:44,272 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-68
+2025-11-13 14:15:44,519 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-39
+2025-11-13 14:15:44,519 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-39
+2025-11-13 14:15:44,752 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-65
+2025-11-13 14:15:44,752 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-65
+2025-11-13 14:15:44,788 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-38
+2025-11-13 14:15:44,789 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-38
+2025-11-13 14:15:44,877 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-51
+2025-11-13 14:15:44,877 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-51
+2025-11-13 14:15:44,894 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-52
+2025-11-13 14:15:44,894 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-52
+2025-11-13 14:15:45,098 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-45
+2025-11-13 14:15:45,098 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-45
+2025-11-13 14:15:45,128 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-56
+2025-11-13 14:15:45,128 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-56
+2025-11-13 14:15:45,139 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-40
+2025-11-13 14:15:45,139 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-40
+2025-11-13 14:15:45,195 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-30
+2025-11-13 14:15:45,195 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-30
+2025-11-13 14:15:45,338 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-55
+2025-11-13 14:15:45,339 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-55
+2025-11-13 14:15:45,444 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-71
+2025-11-13 14:15:45,444 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-71
+2025-11-13 14:15:45,872 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-44
+2025-11-13 14:15:45,872 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-44
+2025-11-13 14:15:46,158 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-70
+2025-11-13 14:15:46,159 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-70
+2025-11-13 14:15:46,193 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-58
+2025-11-13 14:15:46,193 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-58
+2025-11-13 14:15:46,363 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-72
+2025-11-13 14:15:46,363 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-72
+2025-11-13 14:15:46,479 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-73
+2025-11-13 14:15:46,480 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-73
+2025-11-13 14:15:46,486 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-57
+2025-11-13 14:15:46,486 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-57
+2025-11-13 14:15:46,612 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-74
+2025-11-13 14:15:46,612 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-74
+2025-11-13 14:15:46,677 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-78
+2025-11-13 14:15:46,677 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-78
+2025-11-13 14:15:46,682 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-81
+2025-11-13 14:15:46,682 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-81
+2025-11-13 14:15:46,833 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-33
+2025-11-13 14:15:46,833 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-33
+2025-11-13 14:15:46,880 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-96
+2025-11-13 14:15:46,880 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-96
+2025-11-13 14:15:47,024 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-116
+2025-11-13 14:15:47,025 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-116
+2025-11-13 14:15:47,119 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-66
+2025-11-13 14:15:47,119 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-66
+2025-11-13 14:15:47,133 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-91
+2025-11-13 14:15:47,133 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-91
+2025-11-13 14:15:47,137 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-59
+2025-11-13 14:15:47,137 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-59
+2025-11-13 14:15:47,209 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-76
+2025-11-13 14:15:47,209 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-76
+2025-11-13 14:15:47,315 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-69
+2025-11-13 14:15:47,316 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-69
+2025-11-13 14:15:47,354 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-112
+2025-11-13 14:15:47,354 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-112
+2025-11-13 14:15:47,375 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-100
+2025-11-13 14:15:47,375 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-100
+2025-11-13 14:15:47,492 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-47
+2025-11-13 14:15:47,493 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-47
+2025-11-13 14:15:47,521 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-54
+2025-11-13 14:15:47,521 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-54
+2025-11-13 14:15:47,572 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-53
+2025-11-13 14:15:47,572 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-53
+2025-11-13 14:15:48,000 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-80
+2025-11-13 14:15:48,000 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-80
+2025-11-13 14:15:48,096 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-82
+2025-11-13 14:15:48,096 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-82
+2025-11-13 14:15:48,290 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-107
+2025-11-13 14:15:48,290 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-107
+2025-11-13 14:15:48,331 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-87
+2025-11-13 14:15:48,331 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-87
+2025-11-13 14:15:48,375 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-84
+2025-11-13 14:15:48,375 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-84
+2025-11-13 14:15:48,614 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-98
+2025-11-13 14:15:48,614 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-98
+2025-11-13 14:15:48,873 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-132
+2025-11-13 14:15:48,873 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-132
+2025-11-13 14:15:48,942 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-83
+2025-11-13 14:15:48,942 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-83
+2025-11-13 14:15:48,990 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-104
+2025-11-13 14:15:48,990 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-104
+2025-11-13 14:15:49,021 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-86
+2025-11-13 14:15:49,021 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-86
+2025-11-13 14:15:49,028 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-97
+2025-11-13 14:15:49,028 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-97
+2025-11-13 14:15:49,032 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-64
+2025-11-13 14:15:49,032 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-64
+2025-11-13 14:15:49,383 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-89
+2025-11-13 14:15:49,384 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-89
+2025-11-13 14:15:49,398 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-99
+2025-11-13 14:15:49,398 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-99
+2025-11-13 14:15:49,440 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-85
+2025-11-13 14:15:49,440 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-85
+2025-11-13 14:15:49,770 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-102
+2025-11-13 14:15:49,770 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-102
+2025-11-13 14:15:49,807 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-90
+2025-11-13 14:15:49,807 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-90
+2025-11-13 14:15:49,813 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-145
+2025-11-13 14:15:49,813 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-145
+2025-11-13 14:15:49,893 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-111
+2025-11-13 14:15:49,893 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-111
+2025-11-13 14:15:49,998 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-101
+2025-11-13 14:15:49,998 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-101
+2025-11-13 14:15:50,013 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-105
+2025-11-13 14:15:50,013 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-105
+2025-11-13 14:15:50,026 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-79
+2025-11-13 14:15:50,026 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-79
+2025-11-13 14:15:50,035 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-88
+2025-11-13 14:15:50,035 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-88
+2025-11-13 14:15:50,408 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-128
+2025-11-13 14:15:50,408 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-128
+2025-11-13 14:15:50,503 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-126
+2025-11-13 14:15:50,504 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-126
+2025-11-13 14:15:50,507 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-95
+2025-11-13 14:15:50,507 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-95
+2025-11-13 14:15:50,653 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-93
+2025-11-13 14:15:50,654 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-93
+2025-11-13 14:15:50,681 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-108
+2025-11-13 14:15:50,682 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-108
+2025-11-13 14:15:50,704 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-131
+2025-11-13 14:15:50,704 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-131
+2025-11-13 14:15:50,785 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-75
+2025-11-13 14:15:50,785 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-75
+2025-11-13 14:15:50,879 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-94
+2025-11-13 14:15:50,879 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-94
+2025-11-13 14:15:51,033 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-120
+2025-11-13 14:15:51,034 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-120
+2025-11-13 14:15:51,100 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-103
+2025-11-13 14:15:51,100 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-103
+2025-11-13 14:15:51,212 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-67
+2025-11-13 14:15:51,212 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-67
+2025-11-13 14:15:51,238 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-151
+2025-11-13 14:15:51,238 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-151
+2025-11-13 14:15:51,276 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-129
+2025-11-13 14:15:51,276 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-129
+2025-11-13 14:15:51,286 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-130
+2025-11-13 14:15:51,286 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-130
+2025-11-13 14:15:51,383 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-115
+2025-11-13 14:15:51,384 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-115
+2025-11-13 14:15:51,409 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-109
+2025-11-13 14:15:51,410 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-109
+2025-11-13 14:15:51,410 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-77
+2025-11-13 14:15:51,410 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-77
+2025-11-13 14:15:51,479 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-114
+2025-11-13 14:15:51,479 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-114
+2025-11-13 14:15:51,528 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-117
+2025-11-13 14:15:51,528 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-117
+2025-11-13 14:15:51,617 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-147
+2025-11-13 14:15:51,617 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-147
+2025-11-13 14:15:51,632 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-110
+2025-11-13 14:15:51,632 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-110
+2025-11-13 14:15:51,654 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-92
+2025-11-13 14:15:51,654 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-92
+2025-11-13 14:15:51,675 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-167
+2025-11-13 14:15:51,676 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-167
+2025-11-13 14:15:51,748 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-135
+2025-11-13 14:15:51,748 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-135
+2025-11-13 14:15:51,948 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-113
+2025-11-13 14:15:51,948 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-113
+2025-11-13 14:15:52,038 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-166
+2025-11-13 14:15:52,039 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-166
+2025-11-13 14:15:52,066 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-157
+2025-11-13 14:15:52,066 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-157
+2025-11-13 14:15:52,135 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-133
+2025-11-13 14:15:52,135 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-133
+2025-11-13 14:15:52,183 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-146
+2025-11-13 14:15:52,184 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-146
+2025-11-13 14:15:52,256 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-124
+2025-11-13 14:15:52,257 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-124
+2025-11-13 14:15:52,266 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-150
+2025-11-13 14:15:52,266 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-150
+2025-11-13 14:15:52,269 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-143
+2025-11-13 14:15:52,269 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-143
+2025-11-13 14:15:52,380 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-125
+2025-11-13 14:15:52,380 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-125
+2025-11-13 14:15:52,394 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-161
+2025-11-13 14:15:52,394 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-161
+2025-11-13 14:15:52,405 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-119
+2025-11-13 14:15:52,405 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-119
+2025-11-13 14:15:52,505 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-122
+2025-11-13 14:15:52,505 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-122
+2025-11-13 14:15:52,700 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-141
+2025-11-13 14:15:52,700 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-141
+2025-11-13 14:15:52,722 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-148
+2025-11-13 14:15:52,722 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-148
+2025-11-13 14:15:52,755 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-123
+2025-11-13 14:15:52,755 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-123
+2025-11-13 14:15:52,945 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-137
+2025-11-13 14:15:52,945 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-137
+2025-11-13 14:15:53,016 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-121
+2025-11-13 14:15:53,016 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-121
+2025-11-13 14:15:53,413 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-156
+2025-11-13 14:15:53,413 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-156
+2025-11-13 14:15:53,467 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-127
+2025-11-13 14:15:53,467 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-127
+2025-11-13 14:15:53,490 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-106
+2025-11-13 14:15:53,490 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-106
+2025-11-13 14:15:53,523 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-136
+2025-11-13 14:15:53,523 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-136
+2025-11-13 14:15:53,820 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-180
+2025-11-13 14:15:53,820 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-180
+2025-11-13 14:15:53,986 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-165
+2025-11-13 14:15:53,986 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-165
+2025-11-13 14:15:54,058 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-183
+2025-11-13 14:15:54,059 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-183
+2025-11-13 14:15:54,104 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-162
+2025-11-13 14:15:54,104 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-162
+2025-11-13 14:15:54,130 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-173
+2025-11-13 14:15:54,130 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-173
+2025-11-13 14:15:54,315 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-187
+2025-11-13 14:15:54,315 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-187
+2025-11-13 14:15:54,375 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-134
+2025-11-13 14:15:54,375 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-134
+2025-11-13 14:15:54,383 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-140
+2025-11-13 14:15:54,383 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-140
+2025-11-13 14:15:54,484 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-192
+2025-11-13 14:15:54,484 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-192
+2025-11-13 14:15:54,535 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-142
+2025-11-13 14:15:54,535 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-142
+2025-11-13 14:15:54,599 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-118
+2025-11-13 14:15:54,599 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-118
+2025-11-13 14:15:54,698 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-144
+2025-11-13 14:15:54,698 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-144
+2025-11-13 14:15:54,753 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-190
+2025-11-13 14:15:54,753 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-190
+2025-11-13 14:15:54,794 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-153
+2025-11-13 14:15:54,794 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-153
+2025-11-13 14:15:54,848 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-155
+2025-11-13 14:15:54,848 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-155
+2025-11-13 14:15:54,848 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-188
+2025-11-13 14:15:54,848 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-188
+2025-11-13 14:15:54,898 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-138
+2025-11-13 14:15:54,898 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-138
+2025-11-13 14:15:54,923 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-160
+2025-11-13 14:15:54,923 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-160
+2025-11-13 14:15:54,978 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-149
+2025-11-13 14:15:54,978 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-149
+2025-11-13 14:15:55,177 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-174
+2025-11-13 14:15:55,177 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-174
+2025-11-13 14:15:55,370 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-159
+2025-11-13 14:15:55,371 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-159
+2025-11-13 14:15:55,402 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-152
+2025-11-13 14:15:55,403 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-152
+2025-11-13 14:15:55,429 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-175
+2025-11-13 14:15:55,429 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-175
+2025-11-13 14:15:55,441 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-205
+2025-11-13 14:15:55,441 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-205
+2025-11-13 14:15:55,442 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-191
+2025-11-13 14:15:55,442 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-191
+2025-11-13 14:15:55,517 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-168
+2025-11-13 14:15:55,517 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-168
+2025-11-13 14:15:55,593 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-226
+2025-11-13 14:15:55,594 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-226
+2025-11-13 14:15:55,603 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-178
+2025-11-13 14:15:55,604 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-178
+2025-11-13 14:15:55,637 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-170
+2025-11-13 14:15:55,637 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-170
+2025-11-13 14:15:55,665 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-210
+2025-11-13 14:15:55,665 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-210
+2025-11-13 14:15:55,716 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-163
+2025-11-13 14:15:55,716 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-163
+2025-11-13 14:15:55,722 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-204
+2025-11-13 14:15:55,722 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-204
+2025-11-13 14:15:55,799 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-139
+2025-11-13 14:15:55,799 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-139
+2025-11-13 14:15:55,883 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-203
+2025-11-13 14:15:55,884 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-203
+2025-11-13 14:15:55,885 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-182
+2025-11-13 14:15:55,885 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-182
+2025-11-13 14:15:55,891 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-197
+2025-11-13 14:15:55,891 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-197
+2025-11-13 14:15:56,059 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-201
+2025-11-13 14:15:56,059 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-201
+2025-11-13 14:15:56,283 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-158
+2025-11-13 14:15:56,283 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-158
+2025-11-13 14:15:56,295 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-154
+2025-11-13 14:15:56,295 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-154
+2025-11-13 14:15:56,333 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-172
+2025-11-13 14:15:56,333 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-172
+2025-11-13 14:15:56,510 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-223
+2025-11-13 14:15:56,511 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-223
+2025-11-13 14:15:56,512 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-184
+2025-11-13 14:15:56,512 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-184
+2025-11-13 14:15:56,537 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-227
+2025-11-13 14:15:56,537 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-227
+2025-11-13 14:15:56,595 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-241
+2025-11-13 14:15:56,595 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-241
+2025-11-13 14:15:56,758 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-195
+2025-11-13 14:15:56,758 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-195
+2025-11-13 14:15:56,824 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-179
+2025-11-13 14:15:56,824 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-179
+2025-11-13 14:15:56,845 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-200
+2025-11-13 14:15:56,846 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-200
+2025-11-13 14:15:56,940 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-181
+2025-11-13 14:15:56,940 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-181
+2025-11-13 14:15:57,017 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-218
+2025-11-13 14:15:57,017 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-218
+2025-11-13 14:15:57,044 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-232
+2025-11-13 14:15:57,045 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-232
+2025-11-13 14:15:57,053 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-189
+2025-11-13 14:15:57,054 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-189
+2025-11-13 14:15:57,208 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-211
+2025-11-13 14:15:57,208 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-211
+2025-11-13 14:15:57,256 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-196
+2025-11-13 14:15:57,256 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-196
+2025-11-13 14:15:57,274 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-185
+2025-11-13 14:15:57,274 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-185
+2025-11-13 14:15:57,344 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-169
+2025-11-13 14:15:57,344 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-206
+2025-11-13 14:15:57,344 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-169
+2025-11-13 14:15:57,344 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-206
+2025-11-13 14:15:57,379 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-247
+2025-11-13 14:15:57,379 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-247
+2025-11-13 14:15:57,388 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-171
+2025-11-13 14:15:57,388 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-171
+2025-11-13 14:15:57,428 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-208
+2025-11-13 14:15:57,428 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-208
+2025-11-13 14:15:57,462 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-199
+2025-11-13 14:15:57,462 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-199
+2025-11-13 14:15:57,646 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-220
+2025-11-13 14:15:57,646 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-220
+2025-11-13 14:15:57,670 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-164
+2025-11-13 14:15:57,670 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-164
+2025-11-13 14:15:57,702 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-198
+2025-11-13 14:15:57,702 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-198
+2025-11-13 14:15:57,721 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-217
+2025-11-13 14:15:57,722 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-217
+2025-11-13 14:15:57,770 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-214
+2025-11-13 14:15:57,771 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-214
+2025-11-13 14:15:57,799 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-238
+2025-11-13 14:15:57,799 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-238
+2025-11-13 14:15:57,811 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-240
+2025-11-13 14:15:57,811 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-240
+2025-11-13 14:15:57,834 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-228
+2025-11-13 14:15:57,834 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-228
+2025-11-13 14:15:57,852 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-213
+2025-11-13 14:15:57,852 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-213
+2025-11-13 14:15:57,936 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-219
+2025-11-13 14:15:57,936 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-219
+2025-11-13 14:15:58,095 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-193
+2025-11-13 14:15:58,095 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-193
+2025-11-13 14:15:58,151 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-186
+2025-11-13 14:15:58,151 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-186
+2025-11-13 14:15:58,170 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-224
+2025-11-13 14:15:58,170 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-224
+2025-11-13 14:15:58,183 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-234
+2025-11-13 14:15:58,183 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-234
+2025-11-13 14:15:58,184 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-176
+2025-11-13 14:15:58,184 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-176
+2025-11-13 14:15:58,314 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-194
+2025-11-13 14:15:58,314 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-194
+2025-11-13 14:15:58,367 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-236
+2025-11-13 14:15:58,367 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-236
+2025-11-13 14:15:58,391 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-202
+2025-11-13 14:15:58,391 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-202
+2025-11-13 14:15:58,409 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-242
+2025-11-13 14:15:58,409 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-242
+2025-11-13 14:15:58,422 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-209
+2025-11-13 14:15:58,422 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-209
+2025-11-13 14:15:58,423 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-222
+2025-11-13 14:15:58,423 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-222
+2025-11-13 14:15:58,440 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-233
+2025-11-13 14:15:58,440 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-233
+2025-11-13 14:15:58,515 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-207
+2025-11-13 14:15:58,515 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-207
+2025-11-13 14:15:58,567 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-230
+2025-11-13 14:15:58,568 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-230
+2025-11-13 14:15:58,627 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-244
+2025-11-13 14:15:58,627 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-244
+2025-11-13 14:15:58,722 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-250
+2025-11-13 14:15:58,722 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-250
+2025-11-13 14:15:58,768 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-216
+2025-11-13 14:15:58,768 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-216
+2025-11-13 14:15:58,880 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-249
+2025-11-13 14:15:58,880 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-249
+2025-11-13 14:15:59,089 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-215
+2025-11-13 14:15:59,090 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-215
+2025-11-13 14:15:59,237 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-225
+2025-11-13 14:15:59,237 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-225
+2025-11-13 14:15:59,430 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-177
+2025-11-13 14:15:59,431 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-177
+2025-11-13 14:15:59,486 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-245
+2025-11-13 14:15:59,486 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-245
+2025-11-13 14:15:59,673 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-243
+2025-11-13 14:15:59,674 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-243
+2025-11-13 14:15:59,747 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-229
+2025-11-13 14:15:59,747 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-229
+2025-11-13 14:16:00,007 INFO o.a.j.r.Summariser: summary +   6542 in 00:00:30 =  218.0/s Avg:   684 Min:   393 Max:  3496 Err:     0 (0.00%) Active: 8 Started: 250 Finished: 242
+2025-11-13 14:16:00,007 INFO o.a.j.r.Summariser: summary =   7466 in 00:00:39 =  191.8/s Avg:   663 Min:   393 Max:  3496 Err:     0 (0.00%)
+2025-11-13 14:16:00,095 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-231
+2025-11-13 14:16:00,096 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-231
+2025-11-13 14:16:00,131 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-221
+2025-11-13 14:16:00,131 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-221
+2025-11-13 14:16:00,319 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-246
+2025-11-13 14:16:00,320 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-246
+2025-11-13 14:16:00,435 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-212
+2025-11-13 14:16:00,435 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-212
+2025-11-13 14:16:00,505 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-239
+2025-11-13 14:16:00,505 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-239
+2025-11-13 14:16:01,119 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-237
+2025-11-13 14:16:01,119 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-237
+2025-11-13 14:16:01,941 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-248
+2025-11-13 14:16:01,941 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-248
+2025-11-13 14:17:03,598 INFO o.a.j.r.Summariser: summary +     15 in 00:01:04 =    0.2/s Avg:  5445 Min:   416 Max: 75462 Err:     0 (0.00%) Active: 1 Started: 250 Finished: 249
+2025-11-13 14:17:03,599 INFO o.a.j.r.Summariser: summary =   7481 in 00:01:43 =   73.0/s Avg:   672 Min:   393 Max: 75462 Err:     0 (0.00%)
+2025-11-13 14:17:13,109 INFO o.a.j.t.JMeterThread: Thread is done: Carga - Compra 1-235
+2025-11-13 14:17:13,109 INFO o.a.j.t.JMeterThread: Thread finished: Carga - Compra 1-235
+2025-11-13 14:17:13,109 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2025-11-13 14:17:13,111 INFO o.a.j.r.Summariser: summary +     19 in 00:00:10 =    2.0/s Avg:   500 Min:   438 Max:   585 Err:     0 (0.00%) Active: 0 Started: 250 Finished: 250
+2025-11-13 14:17:13,111 INFO o.a.j.r.Summariser: summary =   7500 in 00:01:52 =   66.9/s Avg:   672 Min:   393 Max: 75462 Err:     0 (0.00%)
+2025-11-13 14:17:13,112 INFO o.a.j.JMeter: Generating Dashboard
+2025-11-13 14:17:13,112 INFO o.a.j.r.d.ReportGenerator: Flushing result collector before report Generation
+2025-11-13 14:17:13,127 INFO o.a.j.r.p.NormalizerSampleConsumer: Using format, 'ms', to parse timeStamp field
+2025-11-13 14:17:13,243 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): beginDate produced 0 samples
+2025-11-13 14:17:13,243 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): endDate produced 0 samples
+2025-11-13 14:17:13,244 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ApdexSummaryConsumer#stopProducing(): apdexSummary produced 0 samples
+2025-11-13 14:17:13,244 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.RequestsSummaryConsumer#stopProducing(): requestsSummary produced 0 samples
+2025-11-13 14:17:13,247 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.StatisticsSummaryConsumer#stopProducing(): statisticsSummary produced 0 samples
+2025-11-13 14:17:13,248 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.Top5ErrorsBySamplerConsumer#stopProducing(): top5ErrorsBySampler produced 0 samples
+2025-11-13 14:17:13,248 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ErrorsSummaryConsumer#stopProducing(): errorsSummary produced 0 samples
+2025-11-13 14:17:13,248 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.HitsPerSecondGraphConsumer#stopProducing(): hitsPerSecond produced 0 samples
+2025-11-13 14:17:13,283 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyVSRequestGraphConsumer#stopProducing(): latencyVsRequest produced 0 samples
+2025-11-13 14:17:13,283 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.SyntheticResponseTimeDistributionGraphConsumer#stopProducing(): syntheticResponseTimeDistribution produced 0 samples
+2025-11-13 14:17:13,284 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.BytesThroughputGraphConsumer#stopProducing(): bytesThroughputOverTime produced 0 samples
+2025-11-13 14:17:13,284 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.CodesPerSecondGraphConsumer#stopProducing(): codesPerSecond produced 0 samples
+2025-11-13 14:17:13,309 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeVSRequestGraphConsumer#stopProducing(): responseTimeVsRequest produced 0 samples
+2025-11-13 14:17:13,310 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): startIntervalControlerFilter produced 52500 samples
+2025-11-13 14:17:13,310 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TotalTPSGraphConsumer#stopProducing(): totalTPS produced 0 samples
+2025-11-13 14:17:13,310 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ActiveThreadsGraphConsumer#stopProducing(): activeThreadsOverTime produced 0 samples
+2025-11-13 14:17:13,310 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TimeVSThreadGraphConsumer#stopProducing(): timeVsThreads produced 0 samples
+2025-11-13 14:17:13,310 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeDistributionGraphConsumer#stopProducing(): responseTimeDistribution produced 0 samples
+2025-11-13 14:17:13,310 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TransactionsPerSecondGraphConsumer#stopProducing(): transactionsPerSecond produced 0 samples
+2025-11-13 14:17:13,310 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesGraphConsumer#stopProducing(): responseTimePercentiles produced 0 samples
+2025-11-13 14:17:13,312 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesOverTimeGraphConsumer#stopProducing(): responseTimePercentilesOverTime produced 0 samples
+2025-11-13 14:17:13,312 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeOverTimeGraphConsumer#stopProducing(): responseTimesOverTime produced 0 samples
+2025-11-13 14:17:13,313 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ConnectTimeOverTimeGraphConsumer#stopProducing(): connectTimeOverTime produced 0 samples
+2025-11-13 14:17:13,313 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyOverTimeGraphConsumer#stopProducing(): latenciesOverTime produced 0 samples
+2025-11-13 14:17:13,313 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): nameFilter produced 112500 samples
+2025-11-13 14:17:13,313 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): dateRangeFilter produced 22500 samples
+2025-11-13 14:17:13,313 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.NormalizerSampleConsumer#stopProducing(): normalizer produced 7500 samples
+2025-11-13 14:17:13,313 INFO o.a.j.r.p.CsvFileSampleSource: produce(): 7500 samples produced in 168ms on channel 0
+2025-11-13 14:17:13,313 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'json' of className:'org.apache.jmeter.report.dashboard.JsonExporter'
+2025-11-13 14:17:13,336 INFO o.a.j.r.d.JsonExporter: Found data for consumer statisticsSummary in context
+2025-11-13 14:17:13,336 INFO o.a.j.r.d.JsonExporter: Creating statistics for overall
+2025-11-13 14:17:13,336 INFO o.a.j.r.d.JsonExporter: Creating statistics for other transactions
+2025-11-13 14:17:13,336 INFO o.a.j.r.d.JsonExporter: Checking output folder
+2025-11-13 14:17:13,337 INFO o.a.j.r.d.JsonExporter: Writing statistics JSON to /Users/fernandaprado/Documents/blazedemo_pro/dashboard/statistics.json
+2025-11-13 14:17:13,352 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'html' of className:'org.apache.jmeter.report.dashboard.HtmlTemplateExporter'
+2025-11-13 14:17:13,353 INFO o.a.j.r.d.HtmlTemplateExporter: Will generate dashboard in folder: /Users/fernandaprado/Documents/blazedemo_pro/dashboard
+2025-11-13 14:17:13,384 INFO o.a.j.r.d.HtmlTemplateExporter: Report will be generated in: /Users/fernandaprado/Documents/blazedemo_pro/dashboard, creating folder structure
+2025-11-13 14:17:13,385 INFO o.a.j.r.d.TemplateVisitor: Copying folder from '/opt/homebrew/Cellar/jmeter/5.6.3/libexec/bin/report-template' to '/Users/fernandaprado/Documents/blazedemo_pro/dashboard', got message: /Users/fernandaprado/Documents/blazedemo_pro/dashboard, found non empty folder with following content [/Users/fernandaprado/Documents/blazedemo_pro/dashboard/statistics.json], will be ignored
+2025-11-13 14:17:13,475 INFO o.a.j.JMeter: Dashboard generated
